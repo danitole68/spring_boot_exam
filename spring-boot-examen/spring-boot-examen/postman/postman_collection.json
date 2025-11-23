@@ -1,0 +1,542 @@
+{
+  "info": {
+    "_postman_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Gestión de Proyectos API",
+    "description": "Colección completa de endpoints para la API REST de Gestión de Proyectos de Software",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Desarrolladores",
+      "item": [
+        {
+          "name": "Obtener todos los desarrolladores",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/desarrolladores",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "desarrolladores"]
+            }
+          }
+        },
+        {
+          "name": "Obtener desarrollador por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/desarrolladores/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "desarrolladores", "1"]
+            }
+          }
+        },
+        {
+          "name": "Obtener desarrolladores por especialidad",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/desarrolladores/especialidad/Backend",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "desarrolladores", "especialidad", "Backend"]
+            }
+          }
+        },
+        {
+          "name": "Obtener desarrolladores activos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/desarrolladores/activos",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "desarrolladores", "activos"]
+            }
+          }
+        },
+        {
+          "name": "Crear desarrollador",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Roberto\",\n  \"apellido\": \"Jiménez\",\n  \"email\": \"roberto.jimenez@empresa.com\",\n  \"especialidad\": \"Backend\",\n  \"nivelExperiencia\": \"SENIOR\",\n  \"salarioMensual\": 3200.00,\n  \"fechaContratacion\": \"2024-01-15\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/desarrolladores",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "desarrolladores"]
+            }
+          }
+        },
+        {
+          "name": "Actualizar desarrollador",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Roberto\",\n  \"apellido\": \"Jiménez Actualizado\",\n  \"email\": \"roberto.jimenez@empresa.com\",\n  \"especialidad\": \"FullStack\",\n  \"nivelExperiencia\": \"LEAD\",\n  \"salarioMensual\": 4000.00,\n  \"fechaContratacion\": \"2024-01-15\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/desarrolladores/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "desarrolladores", "1"]
+            }
+          }
+        },
+        {
+          "name": "Eliminar desarrollador",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/desarrolladores/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "desarrolladores", "1"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Proyectos",
+      "item": [
+        {
+          "name": "Obtener todos los proyectos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/proyectos",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "proyectos"]
+            }
+          }
+        },
+        {
+          "name": "Obtener proyecto por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/proyectos/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "proyectos", "1"]
+            }
+          }
+        },
+        {
+          "name": "Obtener proyectos por estado",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/proyectos/estado/EN_DESARROLLO",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "proyectos", "estado", "EN_DESARROLLO"]
+            }
+          }
+        },
+        {
+          "name": "Obtener proyectos por líder",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/proyectos/lider/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "proyectos", "lider", "1"]
+            }
+          }
+        },
+        {
+          "name": "Obtener proyectos activos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/proyectos/activos",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "proyectos", "activos"]
+            }
+          }
+        },
+        {
+          "name": "Crear proyecto",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Sistema de Gestión de Inventarios\",\n  \"codigo\": \"PRJ-2025-002\",\n  \"descripcion\": \"Sistema completo para gestión de inventarios y almacenes\",\n  \"cliente\": \"Logistics Corp\",\n  \"presupuesto\": 85000.00,\n  \"fechaInicio\": \"2025-02-01\",\n  \"fechaFinEstimada\": \"2025-10-31\",\n  \"desarrolladorLiderId\": 1,\n  \"tecnologias\": \"Java,Spring Boot,PostgreSQL,Docker,React\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/proyectos",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "proyectos"]
+            }
+          }
+        },
+        {
+          "name": "Actualizar proyecto",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Sistema de Gestión Empresarial Actualizado\",\n  \"codigo\": \"PRJ-2024-001\",\n  \"descripcion\": \"ERP completo con módulos adicionales\",\n  \"cliente\": \"TechCorp SA\",\n  \"presupuesto\": 180000.00,\n  \"fechaInicio\": \"2024-01-10\",\n  \"fechaFinEstimada\": \"2024-12-31\",\n  \"desarrolladorLiderId\": 1,\n  \"tecnologias\": \"Java,Spring Boot,MySQL,Docker,Angular,Kubernetes\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/proyectos/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "proyectos", "1"]
+            }
+          }
+        },
+        {
+          "name": "Eliminar proyecto",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/proyectos/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "proyectos", "1"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tareas",
+      "item": [
+        {
+          "name": "Obtener todas las tareas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/tareas",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "tareas"]
+            }
+          }
+        },
+        {
+          "name": "Obtener tarea por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/tareas/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "tareas", "1"]
+            }
+          }
+        },
+        {
+          "name": "Obtener tareas por proyecto",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/tareas/proyecto/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "tareas", "proyecto", "1"]
+            }
+          }
+        },
+        {
+          "name": "Obtener tareas por desarrollador",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/tareas/desarrollador/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "tareas", "desarrollador", "1"]
+            }
+          }
+        },
+        {
+          "name": "Obtener tareas por estado",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/tareas/estado/PENDIENTE",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "tareas", "estado", "PENDIENTE"]
+            }
+          }
+        },
+        {
+          "name": "Crear tarea",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"proyectoId\": 1,\n  \"desarrolladorAsignadoId\": 5,\n  \"titulo\": \"Implementar validaciones de formularios\",\n  \"descripcion\": \"Añadir validaciones del lado del cliente y servidor para todos los formularios\",\n  \"prioridad\": \"ALTA\",\n  \"horasEstimadas\": 12,\n  \"fechaLimite\": \"2025-03-15\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/tareas",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "tareas"]
+            }
+          }
+        },
+        {
+          "name": "Actualizar tarea",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"titulo\": \"Implementar validaciones de formularios - ACTUALIZADO\",\n  \"descripcion\": \"Validaciones completas con mensajes de error personalizados\",\n  \"prioridad\": \"CRITICA\",\n  \"estado\": \"EN_PROGRESO\",\n  \"horasReales\": 8,\n  \"fechaLimite\": \"2025-03-10\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/tareas/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "tareas", "1"]
+            }
+          }
+        },
+        {
+          "name": "Eliminar tarea",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/tareas/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "tareas", "1"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Casos de Error",
+      "item": [
+        {
+          "name": "Error - Desarrollador no encontrado",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/desarrolladores/999",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "desarrolladores", "999"]
+            }
+          }
+        },
+        {
+          "name": "Error - Email duplicado",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Test\",\n  \"apellido\": \"Usuario\",\n  \"email\": \"carlos.garcia@empresa.com\",\n  \"especialidad\": \"Backend\",\n  \"nivelExperiencia\": \"JUNIOR\",\n  \"salarioMensual\": 1800.00,\n  \"fechaContratacion\": \"2024-01-01\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/desarrolladores",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "desarrolladores"]
+            }
+          }
+        },
+        {
+          "name": "Error - Validación nombre muy corto",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Ab\",\n  \"apellido\": \"Test\",\n  \"email\": \"test@empresa.com\",\n  \"especialidad\": \"Backend\",\n  \"nivelExperiencia\": \"JUNIOR\",\n  \"salarioMensual\": 1800.00,\n  \"fechaContratacion\": \"2024-01-01\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/desarrolladores",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "desarrolladores"]
+            }
+          }
+        },
+        {
+          "name": "Error - Salario fuera de rango",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Test\",\n  \"apellido\": \"Usuario\",\n  \"email\": \"test2@empresa.com\",\n  \"especialidad\": \"Backend\",\n  \"nivelExperiencia\": \"JUNIOR\",\n  \"salarioMensual\": 500.00,\n  \"fechaContratacion\": \"2024-01-01\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/desarrolladores",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "desarrolladores"]
+            }
+          }
+        },
+        {
+          "name": "Error - Código proyecto duplicado",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Proyecto Test\",\n  \"codigo\": \"PRJ-2024-001\",\n  \"descripcion\": \"Test\",\n  \"cliente\": \"Cliente Test\",\n  \"presupuesto\": 50000.00,\n  \"fechaInicio\": \"2025-01-01\",\n  \"fechaFinEstimada\": \"2025-12-31\",\n  \"desarrolladorLiderId\": 1,\n  \"tecnologias\": \"Java,Spring\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/proyectos",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "proyectos"]
+            }
+          }
+        },
+        {
+          "name": "Error - Tarea título muy corto",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"proyectoId\": 1,\n  \"desarrolladorAsignadoId\": 1,\n  \"titulo\": \"Test\",\n  \"descripcion\": \"Descripción de prueba\",\n  \"prioridad\": \"ALTA\",\n  \"horasEstimadas\": 10,\n  \"fechaLimite\": \"2025-03-15\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/tareas",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "tareas"]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080",
+      "type": "string"
+    }
+  ]
+}
